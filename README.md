@@ -114,7 +114,6 @@ Go tests live in `cmd/registry`, `pkg/idp`, `pkg/policy`, `pkg/protocol` and `pk
 - **The sidecar HTTP API has no authentication.** Compose binds it to `127.0.0.1` only.
 - **Telemetry is stdout only.** There is no OpenTelemetry Collector export.
 - **Not verified here:** the docker-compose testbed and the demo scripts were not run for this README.
-- **Unrelated files in the repo.** `src/`, `main.py`, `uv-install.ps1`, `examples/StressTestProject/` and the `tests/test_*.py` files other than `test_python_sdk.py` belong to a different Python project (a docs scraper and vector store). They are not part of the protocol and are not used by it.
 
 ## License
 

@@ -8,7 +8,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/pki"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/pki"
 )
 
 // maxRequestBytes caps the size of a single identity request.

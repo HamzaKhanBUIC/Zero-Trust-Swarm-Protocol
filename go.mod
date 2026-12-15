@@ -1,4 +1,4 @@
-module github.com/hamza-imran/zero-trust-swarm
+module github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol
 
 go 1.25.0
 

@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/pki"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/pki"
 )
 
 // leafState returns a ConnectionState whose leaf certificate has the given

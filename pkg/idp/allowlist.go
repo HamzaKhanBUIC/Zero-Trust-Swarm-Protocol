@@ -7,7 +7,7 @@ import (
 	"net"
 	"strings"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/pki"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/pki"
 )
 
 // MinTokenLen is the shortest bootstrap token the IdP accepts.

@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/pki"
-	"github.com/hamza-imran/zero-trust-swarm/pkg/registry"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/pki"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/registry"
 )
 
 // stateFor returns a ConnectionState whose peer authenticated as agentID.

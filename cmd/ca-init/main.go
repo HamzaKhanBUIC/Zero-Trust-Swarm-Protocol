@@ -7,7 +7,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/pki"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/pki"
 )
 
 const certsDir = ".certs"

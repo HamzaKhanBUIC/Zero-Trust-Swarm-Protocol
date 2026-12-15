@@ -5,7 +5,7 @@ package policy
 import (
 	"strings"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/protocol"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/protocol"
 )
 
 // Effect determines whether a rule allows or denies an action.

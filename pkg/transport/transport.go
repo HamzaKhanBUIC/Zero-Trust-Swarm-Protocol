@@ -13,8 +13,8 @@ import (
 	"net"
 	"time"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/pki"
-	"github.com/hamza-imran/zero-trust-swarm/pkg/protocol"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/pki"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/protocol"
 )
 
 const ProtocolPrefix = "SWARM-mTLS\n"

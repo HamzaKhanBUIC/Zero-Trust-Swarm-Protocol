@@ -17,11 +17,11 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/idp"
-	"github.com/hamza-imran/zero-trust-swarm/pkg/policy"
-	"github.com/hamza-imran/zero-trust-swarm/pkg/protocol"
-	"github.com/hamza-imran/zero-trust-swarm/pkg/registry"
-	"github.com/hamza-imran/zero-trust-swarm/pkg/transport"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/idp"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/policy"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/protocol"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/registry"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/transport"
 )
 
 func main() {

@@ -14,8 +14,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/hamza-imran/zero-trust-swarm/pkg/idp"
-	"github.com/hamza-imran/zero-trust-swarm/pkg/pki"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/idp"
+	"github.com/HamzaKhanBUIC/Zero-Trust-Swarm-Protocol/pkg/pki"
 )
 
 const certsDir = ".certs"
